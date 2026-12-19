@@ -1,0 +1,42 @@
+{
+  "name": "nepalitech-toolkit",
+  "version": "1.0.0",
+  "description": "Practical Nepal-focused utilities for JavaScript and TypeScript developers.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev": "tsx src/demo.ts"
+  },
+  "keywords": [
+    "nepal",
+    "nepali",
+    "developer-tools",
+    "npr",
+    "phone-validation",
+    "bs-date"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amrit203/nepalitech-toolkit"
+  },
+  "bugs": {
+    "url": "https://github.com/amrit203/nepalitech-toolkit/issues"
+  },
+  "homepage": "https://github.com/amrit203/nepalitech-toolkit#readme",
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8",
+    "tsx": "^4.19.2"
+  }
+}
